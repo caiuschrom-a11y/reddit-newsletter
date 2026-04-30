@@ -1,0 +1,13 @@
+name: SMB Tactical Daily
+niche: small-business operators (HVAC, plumbing, dental, salons, restaurants)
+subreddits:
+  - smallbusiness
+  - Entrepreneur
+  - HVAC
+  - Plumbing
+  - dentistry
+  - bartenders
+  - Etsy
+time_window: day
+limit_per_sub: 8
+max_items_per_issue: 15
